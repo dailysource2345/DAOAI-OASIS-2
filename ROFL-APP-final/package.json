@@ -1,0 +1,19 @@
+{
+  "name": "daoai-rofl-app",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Oasis ROFL Confidential Compute App for DAO AI with TEE Attestation",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node src/test.js"
+  },
+  "author": "DAO AI",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "ethers": "^6.13.5"
+  }
+}
